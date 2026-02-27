@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shafik Qureshi | Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    
+<script>
+const toggleSwitch = document.getElementById('theme-switch');
+
+toggleSwitch.addEventListener('change', function () {
+    document.body.classList.toggle('dark-mode');
+});
+</script>
+    
+<header>
+    <span class="logo">Shafik Qureshi</span>
+    <nav>
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+    <img src="2716bef0-69f3-4ce6-bf2b-d538a578487b (1).jpg" class="profile-photo">
+    <h1>Hi, I'm <span>Shafik Qureshi</span></h1>
+    <p>Full-Stack Developer | React | Node | MongoDB</p>
+    <a href="#contact" class="btn">Hire Me</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a BSC(CA & IT) student passionate about software development.
+        I love building modern web applications and continuously improving my skills.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills-grid">
+        <div class="skill-card"><i class="fab fa-html5"></i><span>HTML5</span></div>
+        <div class="skill-card"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+        <div class="skill-card"><i class="fab fa-js"></i><span>JavaScript</span></div>
+        <div class="skill-card"><i class="fab fa-react"></i><span>React</span></div>
+        <div class="skill-card"><i class="fab fa-python"></i><span>python</span></div>
+        <!-- <div class="skill-card"><i class="fas fa-database"></i><span>MongoDB</span></div> -->
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Get In Touch</h2>
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- Social Section (Add Before Footer) -->
+<section class="social-section">
+    <div class="social-icons">
+        
+        <a href="https://www.linkedin.com/in/qureshi-safik-27812a217/" target="_blank" class="social-icon linkedin">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://github.com/qureshisafik007-art[10]" target="_blank" class="social-icon github">
+            <i class="fab fa-github"></i>
+        </a>
+
+        <a href="mailto:qureshisafik007@gmail.com" class="social-icon email">
+            <i class="fas fa-envelope"></i>
+        </a>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Shafik Qureshi | All Rights Reserved</p>
+</footer>
+<!-- 
+<script>
+const toggleSwitch = document.getElementById('theme-switch');
+
+toggleSwitch.addEventListener('change', function () {
+    document.body.classList.toggle('dark-mode');
+});
+</script> -->
+
+</body>
+</html>
